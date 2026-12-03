@@ -258,11 +258,6 @@ input[type="range"]{width:100%;accent-color:var(--cta)}
 .locked{list-style:none;columns:3 240px;column-gap:40px}
 .locked li{break-inside:avoid;display:flex;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--fill);color:var(--ink-2)}
 .locked b{min-width:1.6em;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink-3)}
-.final{margin-top:44px;border-radius:28px;background:var(--black);color:var(--on-black);padding:clamp(28px,4vw,44px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
-.final .kicker{color:var(--on-black-2)}
-.final h3{font-family:var(--display);font-size:var(--t-h3);font-weight:600;margin-top:4px}
-.final p{color:var(--on-black-2)}
-.final .tag{font-size:12px;padding:5px 12px;border-radius:980px;background:var(--black-3);color:var(--on-black-2)}
 
 /* Héroe del capítulo */
 .chap-hero{padding-block:clamp(56px,8vw,96px) clamp(36px,5vw,56px);text-align:center}
@@ -1818,10 +1813,6 @@ html[data-dir="back"]::view-transition-new(root){animation-name:vt-in-b}
       <div class="open-grid" id="open-grid" data-stagger></div>
       <div class="locked-head"><h3>Próximas entregas</h3><span class="caption" id="locked-count"></span></div>
       <ul class="locked" id="locked-list"></ul>
-      <div class="final reveal">
-        <div><p class="kicker">Cierre</p><h3>Valoración y análisis final</h3><p>La lectura de los 17 capítulos está completa. La valoración personal llega en la próxima entrega.</p></div>
-        <span class="tag">Próximamente</span>
-      </div>
     </div>
   </section>
 </div>
